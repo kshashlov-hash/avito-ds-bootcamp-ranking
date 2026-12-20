@@ -18,17 +18,29 @@ dist/
 .vscode/
 
 # Данные (сырые и обработанные)
-data/raw/*
-data/processed/*
-!data/raw/.gitkeep
-!data/processed/.gitkeep
+ranking/data/raw/*
+ranking/data/processed/*
+!ranking/data/raw/.gitkeep
+!ranking/data/processed/.gitkeep
 
 # Выгрузки, модели и логи
-outputs/*
-!outputs/metrics/
-!outputs/metrics/.gitkeep
-!outputs/.gitkeep
+ranking/outputs/*
+!ranking/outputs/.gitkeep
+!ranking/outputs/metrics/
+!ranking/outputs/metrics/**
+!ranking/outputs/models/
+!ranking/outputs/models/LATEST*
+!ranking/outputs/models/lgbm_ranker_ndcg0.29116_20261220_191853_6c0c5b2/
+!ranking/outputs/models/lgbm_ranker_ndcg0.29116_20261220_191853_6c0c5b2/**
+!ranking/outputs/models/cb_ranker_ndcg0.29184_20261220_201200_6c0c5b2/
+!ranking/outputs/models/cb_ranker_ndcg0.29184_20261220_201200_6c0c5b2/**
+
+# Тяжёлые файлы и бэкапы
+ranking/outputs/submission.csv
+ranking/outputs/blend_val_*.csv
+ranking/outputs/*_backup_*.txt
 
 # Системное
 Thumbs.db
 .DS_Store
+catboost_info/

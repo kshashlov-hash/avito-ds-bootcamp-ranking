@@ -1,0 +1,47 @@
+# Python / окружения
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+src/ranking/__pycache__/
+tests/__pycache__/
+src/ranking.egg-info/
+
+# Jupyter / IDE
+.ipynb_checkpoints/
+.idea/
+.vscode/
+
+# Данные (сырые и обработанные)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Выгрузки, модели и логи
+outputs/*
+!outputs/metrics/
+!outputs/metrics/.gitkeep
+!outputs/.gitkeep
+
+*.pyc
+ranking/data/raw/
+ranking/outputs/submission.csv
+ranking/outputs/blend_val_*.csv
+ranking/outputs/*_backup_*.txt
+
+# Системное
+Thumbs.db
+.DS_Store
+
+# Логи скриптов
+scripts/*.log
+outputs/logs/

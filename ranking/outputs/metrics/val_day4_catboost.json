@@ -1,0 +1,8 @@
+{
+  "model_type": "catboost",
+  "validation_day": 4,
+  "baseline_pctr_ndcg_at_10": 0.2635636164993221,
+  "catboost_ndcg_at_10": 0.29183814530588453,
+  "best_iteration": 89,
+  "n_features": 39
+}
